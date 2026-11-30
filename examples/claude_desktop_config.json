@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hts-lookup": {
+      "type": "streamable-http",
+      "url": "https://hts.epi.me/mcp"
+    }
+  }
+}

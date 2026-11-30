@@ -1,0 +1,10 @@
+{
+  "mcp": {
+    "servers": {
+      "hts-lookup": {
+        "type": "http",
+        "url": "https://hts.epi.me/mcp"
+      }
+    }
+  }
+}
