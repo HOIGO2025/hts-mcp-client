@@ -8,6 +8,7 @@ breakdown, trade actions, and OFAC screening.
 - Docs: https://hts.epi.me/docs
 - Discovery card: https://hts.epi.me/.well-known/agent-card.json
 - Registry: `me.epi.hts/hts-lookup`
+- Glama connector: [![HTS Lookup MCP connector](https://glama.ai/mcp/connectors/me.epi.hts/hts-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/me.epi.hts/hts-lookup)
 
 This repository contains **client configuration only**. The server source is not
 published here.
